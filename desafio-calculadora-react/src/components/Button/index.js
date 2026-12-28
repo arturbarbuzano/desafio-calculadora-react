@@ -1,8 +1,12 @@
-function Button() {
+import { ButtonContainer} from './styles'
+
+function Button({label, onClick}) {
+  console.log(onClick);
+
   return (
-    <div className="App">
-      Olá
-    </div>
+    <ButtonContainer onClick={onClick} type="button">
+      {label}
+    </ButtonContainer>
   );
 }
 

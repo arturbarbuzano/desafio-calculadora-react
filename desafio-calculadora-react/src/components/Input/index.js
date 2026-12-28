@@ -1,8 +1,10 @@
-function Input() {
+import {InputContainer} from './styles';
+
+function Input({value}) {
   return (
-    <div className="App">
-      Olá
-    </div>
+    <InputContainer>
+      <input disabled value={value}/>
+    </InputContainer>
   );
 }
 
