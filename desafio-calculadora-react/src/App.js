@@ -88,19 +88,6 @@ function App() {
   }
 
   function handleSquareNumber() {
-    if (firstNumber === null) {
-      setFirstNumber(String(currentNumber));
-      setCurrentNumber('0');
-      setOperation('√');
-    } else {
-      const square = Math.sqrt(Number(currentNumber));
-      setCurrentNumber(String(square));
-      setFirstNumber(null);
-      setOperation('');
-    }
-  }
-
-  function handleSquareNumber() {
       const square = Math.sqrt(Number(currentNumber));
       setCurrentNumber(String(square));
       setFirstNumber(null);
