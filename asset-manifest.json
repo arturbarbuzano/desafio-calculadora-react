@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.js": "/desafio-calculadora-react/static/js/main.b4f71be8.js",
+    "main.js": "/desafio-calculadora-react/static/js/main.1327e04a.js",
     "index.html": "/desafio-calculadora-react/index.html",
-    "main.b4f71be8.js.map": "/desafio-calculadora-react/static/js/main.b4f71be8.js.map"
+    "main.1327e04a.js.map": "/desafio-calculadora-react/static/js/main.1327e04a.js.map"
   },
   "entrypoints": [
-    "static/js/main.b4f71be8.js"
+    "static/js/main.1327e04a.js"
   ]
 }
