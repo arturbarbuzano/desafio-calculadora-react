@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/calculadora-react/static/js/main.5ee1b3be.js",
+    "index.html": "/calculadora-react/index.html",
+    "main.5ee1b3be.js.map": "/calculadora-react/static/js/main.5ee1b3be.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.5ee1b3be.js"
+  ]
+}
