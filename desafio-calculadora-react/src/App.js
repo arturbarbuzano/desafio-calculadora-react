@@ -128,7 +128,7 @@ function App() {
         case '√':
           handleSquareNumber();
           break;
-        case '¹':
+        case '2^x':
           handleExponentNumber();
           break;
         default:
